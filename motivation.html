@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Source+Sans+3:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap"
       rel="stylesheet"
     />
     <style>
@@ -20,7 +20,7 @@
         color-scheme: light;
         color: #80340d;
         background: #fff;
-        font-family: "Source Sans 3", "Trebuchet MS", sans-serif;
+        font-family: "Pinyon Script", "Brush Script MT", cursive;
       }
 
       * {
@@ -35,14 +35,19 @@
         margin: 0;
         color: #80340d;
         background: #fff;
-        font-size: 1.1rem;
-        line-height: 1.5;
+        font-size: 1.4rem;
+        line-height: 1.55;
       }
 
       a {
         color: inherit;
         text-decoration-thickness: 1px;
         text-underline-offset: 0.15em;
+      }
+
+      a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 3px;
       }
 
       .site-header,
@@ -73,13 +78,13 @@
 
       .nav-links {
         display: flex;
+        justify-content: flex-end;
         flex-wrap: wrap;
         gap: 0.25rem 1.25rem;
       }
 
       .nav-links a {
-        font-size: 1.05rem;
-        font-weight: 600;
+        font-size: 1.35rem;
         text-decoration: none;
       }
 
@@ -98,8 +103,8 @@
 
       .motivation-text {
         max-width: 760px;
-        font-size: clamp(1.35rem, 2.4vw, 1.75rem);
-        line-height: 1.45;
+        font-size: clamp(1.55rem, 2.4vw, 1.9rem);
+        line-height: 1.5;
       }
 
       .motivation-text p {
@@ -137,7 +142,7 @@
     <header class="site-header">
       <a class="brand" href="index.html">Tanz mit mir</a>
       <nav class="nav-links" aria-label="Hauptnavigation">
-        <a href="index.html#projects">Projekte</a>
+        <a href="index.html#projects">Tanzprojekte</a>
         <a href="motivation.html" aria-current="page">Motivation</a>
         <a href="index.html#contact">Kontakt</a>
         <a href="index.html#imprint">Impressum</a>
